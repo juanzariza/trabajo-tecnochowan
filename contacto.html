@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<!-- Página de Contacto de TECNO-CHOWAN -->
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TECNO-CHOWAN | Contacto</title>
+  <!-- Favicon (logo en la pestaña) -->
+  <link rel="icon" href="img/logo.png" type="image/png">
+  <!-- Hoja de estilos compartida -->
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/contacto.css" />
+  <!-- Estilos exclusivos de la página de contacto -->
+  
+</head>
+<body>
+
+  <!-- ============ NAVEGACIÓN ============ -->
+  <nav>
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <img src="img/logo.png" alt="TECNO-CHOWAN Logo">
+        TECNO-<span>CHOWAN</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="servicios.html">Servicios</a></li>
+        <li><a href="productos.html">Productos</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="contacto.html" class="activo">Contacto</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ============ ENCABEZADO DE PÁGINA ============ -->
+  <div class="page-header">
+    <h1>CONTACTO</h1>
+    <p>Escríbenos, llámanos o visítanos. Estamos listos para ayudarte.</p>
+  </div>
+
+  <!-- ============ SECCIÓN PRINCIPAL DE CONTACTO ============ -->
+  <section class="contacto-section">
+    <div class="contacto-grid">
+
+      <!-- ---- FORMULARIO DE CONTACTO ---- -->
+      <div>
+        <h2 class="form-titulo">ENVÍANOS UN MENSAJE</h2>
+
+        <!-- Formulario HTML con todos sus campos -->
+        <form action="#" method="POST">
+
+          <!-- Fila de nombre y correo electrónico --
+          <div class="form-fila">
+            <div class="form-grupo">
+              <label for="nombre">Nombre</label>
+              <!-- Campo de nombre del usuario -->
+              <input type="text" id="nombre" name="nombre" placeholder="Tu nombre completo" required />
+            </div>
+            <div class="form-grupo">
+              <label for="correo">Correo electrónico</label>
+              <!-- Campo de correo electrónico -->
+              <input type="email" id="correo" name="correo" placeholder="tu@correo.com" required />
+            </div>
+          </div>
+
+          <!-- Fila de teléfono y tipo de servicio -->
+          <div class="form-fila">
+            <div class="form-grupo">
+              <label for="telefono">Teléfono</label>
+              <!-- Campo de número de teléfono -->
+              <input type="tel" id="telefono" name="telefono" placeholder="+57 300 000 0000" />
+            </div>
+            <div class="form-grupo">
+              <label for="servicio">Tipo de servicio</label>
+              <!-- Menú desplegable para seleccionar el tipo de servicio -->
+              <select id="servicio" name="servicio">
+                <option value="">Selecciona un servicio...</option>
+                <option value="celular">&#128241; <!-- 📱 --> Reparación de celular</option>
+                <option value="portatil">&#128187; <!-- 💻 --> Reparación de portátil</option>
+                <option value="pc">&#128421; <!-- 🖥️ --> Reparación de PC</option>
+                <option value="audifonos">&#127911; <!-- 🎧 --> Reparación de audífonos</option>
+                <option value="compra">&#128722; <!-- 🛒 --> Compra de producto</option>
+                <option value="otro">&#10067; <!-- ❓ --> Otro</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Campo del asunto -->
+          <div class="form-grupo">
+            <label for="asunto">Asunto</label>
+            <input type="text" id="asunto" name="asunto" placeholder="¿Cuál es el problema o consulta?" />
+          </div>
+
+          <!-- Área de texto para el mensaje detallado -->
+          <div class="form-grupo">
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" name="mensaje"
+              placeholder="Describe el problema de tu equipo o lo que necesitas. Entre más detalle, más rápido podemos ayudarte..."
+              required></textarea>
+          </div>
+
+          <!-- Botón de envío del formulario -->
+          <button type="submit" class="btn-primario form-submit">Enviar mensaje</button>
+
+          <!-- Nota de privacidad -->
+          <p class="form-nota">🔒 Tu información es confidencial y no será compartida con terceros.</p>
+
+        </form>
+      </div>
+
+      <!-- ---- PANEL DE INFORMACIÓN ---- -->
+      <div>
+        <h2 class="info-titulo">INFORMACIÓN DE CONTACTO</h2>
+
+        <!-- Ítem: dirección -->
+        <div class="info-item">
+          <div class="info-icon">&#128205; <!-- 📍 --></div>
+          <div class="info-texto">
+            <h4>DIRECCIÓN</h4>
+            <p>Agustín Codazzi, Cesar<br>Calle 11A # 28-53</p>
+          </div>
+        </div>
+
+        <!-- Ítem: teléfono -->
+        <div class="info-item">
+          <div class="info-icon">&#128222; <!-- 📞 --></div>
+          <div class="info-texto">
+            <h4>TELÉFONO / WHATSAPP</h4>
+            <p>+57 3043382050<br>Atención inmediata vía WhatsApp</p>
+          </div>
+        </div>
+
+        <!-- Ítem: correo electrónico -->
+        <div class="info-item">
+          <div class="info-icon">&#9993; <!-- ✉️ --></div>
+          <div class="info-texto">
+            <h4>CORREO ELECTRÓNICO</h4>
+            <p>Juan.zambranoaar@cun.edu.co<br>isabela.lucuara@cun.edu.co</p>
+          </div>
+        </div>
+
+        <!-- Ítem: redes sociales -->
+        <div class="info-item">
+          <div class="info-icon">&#128242; <!-- 📲 --></div>
+          <div class="info-texto">
+            <h4>REDES SOCIALES</h4>
+            <p>@TECNO-CHOWAN en Instagram<br>TECNO-CHOWAN en Facebook</p>
+          </div>
+        </div>
+
+        <!-- Tabla de horarios de atención -->
+        <div class="horarios">
+          <h4>⏰ HORARIOS DE ATENCIÓN</h4>
+          <div class="horario-fila">
+            <span class="horario-dia">Lunes – Viernes</span>
+            <span class="horario-hora">8:00am – 7:00pm <span class="horario-estado-abierto">● Abierto</span></span>
+          </div>
+          <div class="horario-fila">
+            <span class="horario-dia">Sábado</span>
+            <span class="horario-hora">9:00am – 5:00pm <span class="horario-estado-abierto">● Abierto</span></span>
+          </div>
+          <div class="horario-fila">
+            <span class="horario-dia">Domingo</span>
+            <span class="horario-hora" style="color: var(--color-gris);">Cerrado</span>
+          </div>
+          <div class="horario-fila">
+            <span class="horario-dia">Festivos</span>
+            <span class="horario-hora" style="color: var(--color-gris);">Consultar disponibilidad</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Mapa real (OpenStreetMap) -->
+    <div class="mapa-real">
+      <h3>Ubicación: Agustín Codazzi, Cesar — Calle 11A # 28-53</h3>
+      <div class="mapa-embed">
+        <iframe
+          title="Mapa de Agustín Codazzi, Cesar — Calle 11A # 28-53"
+          src="https://www.openstreetmap.org/export/embed.html?bbox=-73.2455%2C10.035%2C-73.2405%2C10.039&layer=mapnik&marker=10.0370%2C-73.2430"
+          style="border:0"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          allowfullscreen>
+        </iframe>
+      </div>
+      <p class="mapa-link">
+        <a href="https://www.openstreetmap.org/?mlat=10.0370&mlon=-73.2430#map=18/10.0370/-73.2430" target="_blank" rel="noopener">Abrir en OpenStreetMap</a>
+      </p>
+    </div>
+
+  </section>
+
+  <!-- ============ PREGUNTAS FRECUENTES (FAQ) ============ -->
+  <section class="faq">
+    <div class="seccion-titulo">
+      <h2>PREGUNTAS FRECUENTES</h2>
+      <p>Respuestas rápidas a las dudas más comunes de nuestros clientes.</p>
+    </div>
+    <!-- Grilla de preguntas y respuestas -->
+    <div class="faq-grid">
+
+      <div class="faq-card">
+        <h3>¿Cuánto tiempo tarda una reparación?</h3>
+        <p>La mayoría de reparaciones básicas (pantallas, baterías) se realizan en 1 a 2 horas. Reparaciones complejas pueden tomar 24 a 48 horas.</p>
+      </div>
+
+      <div class="faq-card">
+        <h3>¿Ofrecen garantía en los servicios?</h3>
+        <p>Sí. Todos nuestros servicios tienen garantía de 6 meses en partes y mano de obra, sin costos adicionales ni letra pequeña.</p>
+      </div>
+
+      <div class="faq-card">
+        <h3>¿El diagnóstico tiene algún costo?</h3>
+        <p>No. El diagnóstico inicial es completamente gratuito. Solo pagas si decides autorizar la reparación.</p>
+      </div>
+
+      <div class="faq-card">
+        <h3>¿Trabajan con repuestos originales?</h3>
+        <p>Usamos repuestos originales o de calidad premium según la disponibilidad. Siempre te informamos antes de proceder.</p>
+      </div>
+
+      <div class="faq-card">
+        <h3>¿Puedo seguir el estado de mi reparación?</h3>
+        <p>Sí. Te notificamos por WhatsApp en cada etapa del proceso: recepción, diagnóstico, reparación y entrega.</p>
+      </div>
+
+      <div class="faq-card">
+        <h3>¿Compran equipos dañados o usados?</h3>
+        <p>Sí, compramos equipos usados o con daños. Escríbenos con fotos del dispositivo para darte una valoración.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">TECNO-<span>CHOWAN</span></div>
+        <p class="footer-desc">Tu taller de tecnología de confianza en Bogotá.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navegación</h4>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="servicios.html">Servicios</a></li>
+          <li><a href="productos.html">Productos</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contacto</h4>
+        <ul>
+          <li><a href="#">&#128205; <!-- 📍 --> Agustin Codazzi - Cesar</a></li>
+          <li><a href="#">&#128222; <!-- 📞 --> +57 3043382050</a></li>
+          <li><a href="#">&#9993; <!-- ✉️ --> juan.zambranoaar@cun.edu.co</a></li>
+          <li><a href="#">&#128336; <!-- 🕐 --> Lun–Sáb 8am–7pm</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 TECNO-CHOWAN — Todos los derechos reservados.</div>
+  </footer>
+
+</body>
+</html>

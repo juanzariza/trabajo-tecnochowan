@@ -1,0 +1,337 @@
+ /* Encabezado interior */
+    .page-header {
+      padding: 80px 24px 60px;
+      text-align: center;
+      border-bottom: 1px solid var(--color-borde);
+    }
+    .page-header h1 {
+      font-family: var(--fuente-titulo);
+      font-size: 3rem;
+      font-weight: 900;
+      letter-spacing: 5px;
+      margin-bottom: 16px;
+    }
+    .page-header p {
+      color: var(--color-gris);
+      font-size: 1.05rem;
+    }
+
+    /* ---- SECCIÓN PRINCIPAL DE CONTACTO ---- */
+    .contacto-section {
+      padding: 80px 24px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    /* Layout de dos columnas: formulario + información */
+    .contacto-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr;
+      gap: 60px;
+      align-items: start;
+    }
+
+    /* ---- FORMULARIO DE CONTACTO ---- */
+    .form-titulo {
+      font-family: var(--fuente-titulo);
+      font-size: 1.3rem;
+      letter-spacing: 3px;
+      color: var(--color-blanco);
+      margin-bottom: 32px;
+    }
+
+    /* Línea decorativa del título del formulario */
+    .form-titulo::after {
+      content: '';
+      display: block;
+      width: 40px;
+      height: 3px;
+      background: var(--color-azul);
+      margin-top: 12px;
+      box-shadow: var(--sombra-azul);
+    }
+
+    /* Grupo de campo del formulario */
+    .form-grupo {
+      margin-bottom: 24px;
+    }
+
+    /* Etiqueta del campo */
+    .form-grupo label {
+      display: block;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--color-gris);
+      margin-bottom: 8px;
+    }
+
+    /* Campos de texto del formulario */
+    .form-grupo input,
+    .form-grupo select,
+    .form-grupo textarea {
+      width: 100%;
+      background: var(--color-card);
+      border: 1px solid var(--color-borde);
+      border-radius: 10px;
+      padding: 14px 18px;
+      color: var(--color-blanco);
+      font-family: var(--fuente-cuerpo);
+      font-size: 0.95rem;
+      transition: var(--transicion);
+      outline: none;
+    }
+
+    /* Estado focus de los campos */
+    .form-grupo input:focus,
+    .form-grupo select:focus,
+    .form-grupo textarea:focus {
+      border-color: var(--color-azul);
+      box-shadow: 0 0 0 3px rgba(0, 170, 255, 0.1);
+      background: rgba(0, 170, 255, 0.05);
+    }
+
+    /* Opciones del select */
+    .form-grupo select option {
+      background: var(--color-fondo);
+    }
+
+    /* Área de texto para el mensaje */
+    .form-grupo textarea {
+      resize: vertical;
+      min-height: 130px;
+    }
+
+    /* Fila con dos columnas dentro del formulario */
+    .form-fila {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    /* Botón de envío del formulario */
+    .form-submit {
+      width: 100%;
+      padding: 16px;
+      font-size: 0.9rem;
+      letter-spacing: 3px;
+      margin-top: 8px;
+    }
+
+    /* Nota legal debajo del formulario */
+    .form-nota {
+      color: var(--color-gris);
+      font-size: 0.78rem;
+      text-align: center;
+      margin-top: 16px;
+    }
+
+    /* ---- PANEL DE INFORMACIÓN DE CONTACTO ---- */
+    .info-titulo {
+      font-family: var(--fuente-titulo);
+      font-size: 1.3rem;
+      letter-spacing: 3px;
+      color: var(--color-blanco);
+      margin-bottom: 32px;
+    }
+
+    .info-titulo::after {
+      content: '';
+      display: block;
+      width: 40px;
+      height: 3px;
+      background: var(--color-azul);
+      margin-top: 12px;
+    }
+
+    /* Ítem de información de contacto */
+    .info-item {
+      display: flex;
+      gap: 16px;
+      margin-bottom: 28px;
+      align-items: flex-start;
+    }
+
+    /* Ícono del ítem de información */
+    .info-icon {
+      width: 46px;
+      height: 46px;
+      background: rgba(0,170,255,0.1);
+      border: 1px solid rgba(0,170,255,0.3);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.2rem;
+      flex-shrink: 0;
+    }
+
+    /* Texto del ítem de información */
+    .info-texto h4 {
+      font-family: var(--fuente-titulo);
+      font-size: 0.75rem;
+      letter-spacing: 2px;
+      color: var(--color-azul);
+      margin-bottom: 4px;
+    }
+
+    .info-texto p {
+      color: var(--color-gris);
+      font-size: 0.9rem;
+      line-height: 1.5;
+    }
+
+    /* ---- HORARIOS ---- */
+    .horarios {
+      background: var(--color-card);
+      border: 1px solid var(--color-borde);
+      border-radius: var(--radio);
+      padding: 28px;
+      margin-top: 32px;
+    }
+
+    /* Título de horarios */
+    .horarios h4 {
+      font-family: var(--fuente-titulo);
+      font-size: 0.8rem;
+      letter-spacing: 2px;
+      color: var(--color-azul);
+      margin-bottom: 20px;
+    }
+
+    /* Fila de horario */
+    .horario-fila {
+      display: flex;
+      justify-content: space-between;
+      padding: 10px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.05);
+      font-size: 0.88rem;
+    }
+
+    .horario-fila:last-child {
+      border-bottom: none;
+    }
+
+    /* Nombre del día */
+    .horario-dia {
+      color: var(--color-gris);
+    }
+
+    /* Hora del horario */
+    .horario-hora {
+      color: var(--color-blanco);
+      font-weight: 600;
+    }
+
+    /* Indicador de abierto/cerrado */
+    .horario-estado-abierto {
+      color: var(--color-exito);
+      font-size: 0.75rem;
+    }
+
+    /* ---- MAPA REAL ---- */
+    .mapa-real {
+      background: var(--color-card);
+      border: 1px solid var(--color-borde);
+      border-radius: 20px;
+      padding: 16px;
+      margin-top: 60px;
+    }
+
+    .mapa-real h3 {
+      font-family: var(--fuente-titulo);
+      font-size: 0.9rem;
+      letter-spacing: 2px;
+      color: var(--color-azul);
+      margin: 8px 0 16px 8px;
+    }
+
+    .mapa-embed {
+      position: relative;
+      width: 100%;
+      padding-bottom: 56.25%; /* 16:9 */
+      border-radius: 14px;
+      overflow: hidden;
+      background: #0a0f14;
+      border: 1px solid var(--color-borde);
+    }
+
+    .mapa-embed iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+    }
+
+    .mapa-link {
+      margin-top: 10px;
+      text-align: right;
+    }
+
+    .mapa-link a {
+      color: var(--color-azul);
+      text-decoration: none;
+    }
+
+    .mapa-link a:hover {
+      text-decoration: underline;
+    }
+
+    /* ---- FAQ ---- */
+    .faq {
+      padding: 80px 24px;
+      background: var(--color-fondo-2);
+      border-top: 1px solid var(--color-borde);
+    }
+
+    /* Grilla de preguntas frecuentes */
+    .faq-grid {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+
+    /* Tarjeta de pregunta frecuente */
+    .faq-card {
+      background: var(--color-card);
+      border: 1px solid var(--color-borde);
+      border-radius: var(--radio);
+      padding: 28px;
+      transition: var(--transicion);
+    }
+
+    .faq-card:hover {
+      border-color: var(--color-azul);
+    }
+
+    /* Pregunta del FAQ */
+    .faq-card h3 {
+      font-family: var(--fuente-titulo);
+      font-size: 0.85rem;
+      letter-spacing: 1px;
+      color: var(--color-azul);
+      margin-bottom: 12px;
+    }
+
+    /* Respuesta del FAQ */
+    .faq-card p {
+      color: var(--color-gris);
+      font-size: 0.88rem;
+      line-height: 1.7;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .contacto-grid { grid-template-columns: 1fr; }
+      .faq-grid { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 600px) {
+      .form-fila { grid-template-columns: 1fr; }
+      .page-header h1 { font-size: 2rem; }
+    }
+ 

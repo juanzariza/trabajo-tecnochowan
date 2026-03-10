@@ -1,0 +1,291 @@
+ /* Encabezado interior */
+    .page-header {
+      padding: 80px 24px 60px;
+      text-align: center;
+      border-bottom: 1px solid var(--color-borde);
+    }
+    .page-header h1 {
+      font-family: var(--fuente-titulo);
+      font-size: 3rem;
+      font-weight: 900;
+      letter-spacing: 5px;
+      margin-bottom: 16px;
+    }
+    .page-header p {
+      color: var(--color-gris);
+      font-size: 1.05rem;
+    }
+
+    /* ---- SECCIÓN DE HISTORIA ---- */
+    .historia {
+      padding: 100px 24px;
+    }
+
+    /* Layout de dos columnas para la historia */
+    .historia-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: center;
+    }
+
+    /* Columna de texto de la historia */
+    .historia-texto h2 {
+      font-family: var(--fuente-titulo);
+      font-size: 2rem;
+      letter-spacing: 3px;
+      margin-bottom: 24px;
+      color: var(--color-blanco);
+    }
+
+    /* Línea de acento bajo el título de historia */
+    .historia-texto h2::after {
+      content: '';
+      display: block;
+      width: 50px;
+      height: 3px;
+      background: var(--color-azul);
+      margin-top: 14px;
+      box-shadow: var(--sombra-azul);
+    }
+
+    /* Párrafos de la historia */
+    .historia-texto p {
+      color: var(--color-gris);
+      margin-bottom: 20px;
+      line-height: 1.8;
+      font-size: 0.97rem;
+    }
+
+    /* Panel visual de estadísticas en la columna derecha */
+    .historia-panel {
+      background: var(--color-card);
+      border: 1px solid var(--color-borde);
+      border-radius: 20px;
+      padding: 40px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+    }
+
+    /* Ítem individual dentro del panel */
+    .panel-item {
+      text-align: center;
+      padding: 28px 16px;
+      background: rgba(0,170,255,0.05);
+      border: 1px solid rgba(0,170,255,0.15);
+      border-radius: 12px;
+    }
+
+    /* Número grande del ítem */
+    .panel-numero {
+      font-family: var(--fuente-titulo);
+      font-size: 2.2rem;
+      font-weight: 900;
+      color: var(--color-azul);
+      display: block;
+      margin-bottom: 8px;
+    }
+
+    /* Etiqueta del ítem */
+    .panel-label {
+      color: var(--color-gris);
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    /* ---- SECCIÓN DE VALORES ---- */
+    .valores {
+      background: var(--color-fondo-2);
+      border-top: 1px solid var(--color-borde);
+      border-bottom: 1px solid var(--color-borde);
+      padding: 100px 24px;
+    }
+
+    /* Grilla de tarjetas de valores */
+    .valores-grid {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+    }
+
+    /* Ícono del valor */
+    .valor-icon {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+      display: block;
+    }
+
+    /* Título del valor */
+    .valores-grid .card h3 {
+      font-family: var(--fuente-titulo);
+      font-size: 0.9rem;
+      letter-spacing: 2px;
+      color: var(--color-azul);
+      margin-bottom: 14px;
+    }
+
+    /* Texto del valor */
+    .valores-grid .card p {
+      color: var(--color-gris);
+      font-size: 0.9rem;
+      line-height: 1.7;
+    }
+
+    /* ---- SECCIÓN DE EQUIPO ---- */
+    .equipo {
+      padding: 100px 24px;
+    }
+
+    /* Grilla de miembros del equipo */
+    .equipo-grid {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+    }
+
+    /* Tarjeta de miembro del equipo */
+    .miembro-card {
+      background: var(--color-card);
+      border: 1px solid var(--color-borde);
+      border-radius: var(--radio);
+      overflow: hidden;
+      transition: var(--transicion);
+      text-align: center;
+    }
+
+    .miembro-card:hover {
+      border-color: var(--color-azul);
+      transform: translateY(-4px);
+    }
+
+    /* Avatar del miembro (emoji de representación) */
+    .miembro-avatar {
+      height: 130px;
+      background: linear-gradient(135deg, rgba(0,170,255,0.15), rgba(0,229,255,0.05));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 4rem;
+      border-bottom: 1px solid var(--color-borde);
+    }
+
+    /* Información del miembro */
+    .miembro-info {
+      padding: 20px 16px;
+    }
+
+    /* Nombre del miembro */
+    .miembro-nombre {
+      font-family: var(--fuente-titulo);
+      font-size: 0.85rem;
+      letter-spacing: 1px;
+      color: var(--color-blanco);
+      margin-bottom: 6px;
+    }
+
+    /* Cargo del miembro */
+    .miembro-cargo {
+      color: var(--color-azul);
+      font-size: 0.8rem;
+      margin-bottom: 10px;
+    }
+
+    /* Experiencia del miembro */
+    .miembro-exp {
+      color: var(--color-gris);
+      font-size: 0.78rem;
+    }
+
+    /* ---- LÍNEA DE TIEMPO ---- */
+    .timeline {
+      padding: 80px 24px;
+      background: var(--color-fondo-2);
+      border-top: 1px solid var(--color-borde);
+    }
+
+    /* Contenedor central de la línea de tiempo */
+    .timeline-inner {
+      max-width: 700px;
+      margin: 0 auto;
+      position: relative;
+    }
+
+    /* Línea vertical central */
+    .timeline-inner::before {
+      content: '';
+      position: absolute;
+      left: 20px;
+      top: 0; bottom: 0;
+      width: 2px;
+      background: linear-gradient(to bottom, var(--color-azul), transparent);
+    }
+
+    /* Ítem de la línea de tiempo */
+    .timeline-item {
+      display: flex;
+      gap: 32px;
+      margin-bottom: 40px;
+      align-items: flex-start;
+    }
+
+    /* Punto de la línea de tiempo */
+    .timeline-punto {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: rgba(0,170,255,0.15);
+      border: 2px solid var(--color-azul);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1rem;
+      flex-shrink: 0;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* Contenido de cada hito */
+    .timeline-content {
+      padding-top: 8px;
+    }
+
+    /* Año del hito */
+    .timeline-year {
+      font-family: var(--fuente-titulo);
+      font-size: 0.75rem;
+      letter-spacing: 3px;
+      color: var(--color-azul);
+      margin-bottom: 6px;
+    }
+
+    /* Título del hito */
+    .timeline-content h3 {
+      font-family: var(--fuente-titulo);
+      font-size: 1rem;
+      letter-spacing: 1px;
+      color: var(--color-blanco);
+      margin-bottom: 8px;
+    }
+
+    /* Descripción del hito */
+    .timeline-content p {
+      color: var(--color-gris);
+      font-size: 0.88rem;
+      line-height: 1.6;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .historia-inner { grid-template-columns: 1fr; gap: 40px; }
+      .valores-grid { grid-template-columns: 1fr; }
+      .equipo-grid { grid-template-columns: repeat(2, 1fr); }
+      .page-header h1 { font-size: 2rem; }
+    }

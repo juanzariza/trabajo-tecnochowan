@@ -1,0 +1,622 @@
+/* ============================================
+   TECNO-CHOWAN - Hoja de estilos principal
+   Paleta: Dark tech con acentos azul eléctrico
+   ============================================ */
+
+/* Importación de fuentes desde Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Exo+2:wght@300;400;600&display=swap');
+
+/* Variables CSS globales */
+:root {
+  --color-fondo: #0a0e1a;           /* Fondo principal oscuro */
+  --color-fondo-2: #0f1629;         /* Fondo secundario */
+  --color-card: #131929;            /* Color de tarjetas */
+  --color-borde: #1e2d4a;           /* Color de bordes */
+  --color-azul: #00aaff;            /* Azul eléctrico principal */
+  --color-azul-oscuro: #0077cc;     /* Azul oscuro para hover */
+  --color-cyan: #00e5ff;            /* Cyan para acentos */
+  --color-blanco: #e8f0fe;          /* Blanco suave */
+  --color-gris: #8899bb;            /* Texto secundario */
+  --color-exito: #00e676;           /* Verde para badges */
+  --fuente-titulo: 'Orbitron', monospace;   /* Fuente para títulos */
+  --fuente-cuerpo: 'Exo 2', sans-serif;     /* Fuente para texto */
+  --sombra-azul: 0 0 20px rgba(0, 170, 255, 0.3);   /* Sombra azul */
+  --sombra-card: 0 8px 32px rgba(0, 0, 0, 0.4);     /* Sombra de tarjetas */
+  --radio: 12px;                    /* Radio de bordes */
+  --transicion: all 0.3s ease;      /* Transición estándar */
+}
+
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Estilos base del body */
+body {
+  background-color: var(--color-fondo);
+  color: var(--color-blanco);
+  font-family: var(--fuente-cuerpo);
+  font-weight: 400;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* Efecto de cuadrícula en el fondo */
+body::before {
+  content: '';
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background-image:
+    linear-gradient(rgba(0, 170, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 170, 255, 0.03) 1px, transparent 1px);
+  background-size: 50px 50px;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Contenedor principal */
+.contenedor {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+  position: relative;
+  z-index: 1;
+}
+
+/* ============================================
+   NAVEGACIÓN
+   ============================================ */
+nav {
+  background: rgba(10, 14, 26, 0.95);
+  border-bottom: 1px solid var(--color-borde);
+  padding: 0 24px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  backdrop-filter: blur(10px);
+}
+
+/* Contenido interno del nav */
+.nav-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 70px;
+}
+
+/* Logo del nav */
+.nav-logo {
+  font-family: var(--fuente-titulo);
+  font-size: 1.4rem;
+  font-weight: 900;
+  color: var(--color-azul);
+  text-decoration: none;
+  letter-spacing: 2px;
+  text-shadow: var(--sombra-azul);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.nav-logo img {
+  height: 50px;
+  width: auto;
+}
+
+/* Span de acento del logo */
+.nav-logo span {
+  color: var(--color-cyan);
+}
+
+/* Lista de enlaces de navegación */
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 8px;
+}
+
+/* Cada enlace del nav */
+.nav-links a {
+  color: var(--color-gris);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  padding: 8px 16px;
+  border-radius: 6px;
+  transition: var(--transicion);
+  position: relative;
+}
+
+/* Efecto hover en links del nav */
+.nav-links a:hover,
+.nav-links a.activo {
+  color: var(--color-azul);
+  background: rgba(0, 170, 255, 0.1);
+}
+
+/* ============================================
+   BOTONES
+   ============================================ */
+
+/* Botón primario */
+.btn-primario {
+  display: inline-block;
+  background: var(--color-azul);
+  color: #fff;
+  padding: 14px 32px;
+  border-radius: var(--radio);
+  text-decoration: none;
+  font-family: var(--fuente-titulo);
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  transition: var(--transicion);
+  border: none;
+  cursor: pointer;
+  box-shadow: var(--sombra-azul);
+}
+
+.btn-primario:hover {
+  background: var(--color-cyan);
+  transform: translateY(-2px);
+  box-shadow: 0 0 30px rgba(0, 229, 255, 0.5);
+}
+
+/* Botón secundario (outline) */
+.btn-secundario {
+  display: inline-block;
+  background: transparent;
+  color: var(--color-azul);
+  padding: 12px 30px;
+  border-radius: var(--radio);
+  text-decoration: none;
+  font-family: var(--fuente-titulo);
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  transition: var(--transicion);
+  border: 2px solid var(--color-azul);
+  cursor: pointer;
+}
+
+.btn-secundario:hover {
+  background: rgba(0, 170, 255, 0.15);
+  transform: translateY(-2px);
+}
+
+/* ============================================
+   TARJETAS (CARDS)
+   ============================================ */
+.card {
+  background: var(--color-card);
+  border: 1px solid var(--color-borde);
+  border-radius: var(--radio);
+  padding: 32px;
+  transition: var(--transicion);
+  box-shadow: var(--sombra-card);
+}
+
+.card:hover {
+  border-color: var(--color-azul);
+  transform: translateY(-4px);
+  box-shadow: var(--sombra-azul), var(--sombra-card);
+}
+
+/* ============================================
+   TÍTULOS DE SECCIÓN
+   ============================================ */
+.seccion-titulo {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.seccion-titulo h2 {
+  font-family: var(--fuente-titulo);
+  font-size: 2.2rem;
+  font-weight: 900;
+  color: var(--color-blanco);
+  letter-spacing: 3px;
+  margin-bottom: 16px;
+}
+
+/* Línea decorativa bajo el título */
+.seccion-titulo h2::after {
+  content: '';
+  display: block;
+  width: 60px;
+  height: 3px;
+  background: var(--color-azul);
+  margin: 16px auto 0;
+  box-shadow: var(--sombra-azul);
+}
+
+.seccion-titulo p {
+  color: var(--color-gris);
+  font-size: 1.05rem;
+  max-width: 550px;
+  margin: 0 auto;
+}
+
+/* Badge de estado */
+.badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.badge-verde {
+  background: rgba(0, 230, 118, 0.15);
+  color: var(--color-exito);
+  border: 1px solid rgba(0, 230, 118, 0.3);
+}
+
+.badge-azul {
+  background: rgba(0, 170, 255, 0.15);
+  color: var(--color-azul);
+  border: 1px solid rgba(0, 170, 255, 0.3);
+}
+
+/* ============================================
+   FOOTER
+   ============================================ */
+footer {
+  background: var(--color-fondo-2);
+  border-top: 1px solid var(--color-borde);
+  padding: 60px 24px 30px;
+  margin-top: 80px;
+}
+
+.footer-grid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+.footer-logo {
+  font-family: var(--fuente-titulo);
+  font-size: 1.3rem;
+  color: var(--color-azul);
+  margin-bottom: 12px;
+  text-shadow: var(--sombra-azul);
+}
+
+.footer-logo span {
+  color: var(--color-cyan);
+}
+
+.footer-desc {
+  color: var(--color-gris);
+  font-size: 0.9rem;
+  line-height: 1.7;
+}
+
+.footer-col h4 {
+  font-family: var(--fuente-titulo);
+  font-size: 0.8rem;
+  letter-spacing: 2px;
+  color: var(--color-azul);
+  margin-bottom: 16px;
+  text-transform: uppercase;
+}
+
+.footer-col ul {
+  list-style: none;
+}
+
+.footer-col ul li {
+  margin-bottom: 10px;
+}
+
+.footer-col ul li a {
+  color: var(--color-gris);
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: var(--transicion);
+}
+
+.footer-col ul li a:hover {
+  color: var(--color-azul);
+}
+
+.footer-bottom {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+  padding-top: 30px;
+  border-top: 1px solid var(--color-borde);
+  color: var(--color-gris);
+  font-size: 0.85rem;
+}
+
+/* ============================================
+   ÍCONO SVG GENÉRICO
+   ============================================ */
+.icono {
+  width: 48px;
+  height: 48px;
+  background: rgba(0, 170, 255, 0.1);
+  border: 1px solid rgba(0, 170, 255, 0.3);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+}
+
+/* ============================================
+   ANIMACIONES
+   ============================================ */
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pulseGlow {
+  0%, 100% { box-shadow: 0 0 10px rgba(0, 170, 255, 0.3); }
+  50%       { box-shadow: 0 0 30px rgba(0, 170, 255, 0.7); }
+}
+
+.animar {
+  animation: fadeInUp 0.7s ease forwards;
+}
+
+/* Responsive básico */
+@media (max-width: 768px) {
+  .footer-grid { grid-template-columns: 1fr; }
+  .nav-links { gap: 4px; }
+  .nav-links a { padding: 6px 10px; font-size: 0.78rem; }
+}
+
+
+ /*-- Estilos exclusivos de la página de inicio -->
+    /* ---- HERO (Sección principal) ---- */
+    .hero {
+      min-height: 90vh;
+      display: flex;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+      padding: 80px 24px;
+      background-image: url('../img/logo123.png');
+      background-position: right center;
+      background-repeat: no-repeat;
+      background-size: 45%;
+    }
+
+    /* Círculo decorativo de fondo */
+    .hero::after {
+      content: '';
+      position: absolute;
+      right: -200px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 600px;
+      height: 600px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(0,170,255,0.12) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    /* Contenido del hero */
+    .hero-contenido {
+      max-width: 1200px;
+      margin: 0 auto;
+      width: 100%;
+    }
+
+    /* Tag sobre el título principal */
+    .hero-tag {
+      display: inline-block;
+      background: rgba(0, 170, 255, 0.1);
+      border: 1px solid rgba(0, 170, 255, 0.4);
+      color: var(--color-azul);
+      padding: 6px 18px;
+      border-radius: 20px;
+      font-size: 0.8rem;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      margin-bottom: 24px;
+      font-family: var(--fuente-titulo);
+      animation: fadeInUp 0.5s ease;
+    }
+
+    /* Título principal gigante */
+    .hero h1 {
+      font-family: var(--fuente-titulo);
+      font-size: clamp(2.5rem, 7vw, 5.5rem);
+      font-weight: 900;
+      line-height: 1.05;
+      letter-spacing: 4px;
+      color: var(--color-blanco);
+      margin-bottom: 24px;
+      animation: fadeInUp 0.6s ease 0.1s both;
+    }
+
+    /* Palabra de acento en cyan */
+    .hero h1 .acento {
+      color: var(--color-azul);
+      text-shadow: 0 0 40px rgba(0, 170, 255, 0.5);
+    }
+
+    /* Subtítulo del hero */
+    .hero-subtitulo {
+      font-size: 1.15rem;
+      color: var(--color-gris);
+      max-width: 520px;
+      margin-bottom: 40px;
+      line-height: 1.8;
+      animation: fadeInUp 0.6s ease 0.2s both;
+    }
+
+    /* Contenedor de botones del hero */
+    .hero-botones {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      animation: fadeInUp 0.6s ease 0.3s both;
+    }
+
+    /* ---- ESTADÍSTICAS ---- */
+    .stats {
+      padding: 60px 24px;
+      border-top: 1px solid var(--color-borde);
+      border-bottom: 1px solid var(--color-borde);
+    }
+
+    /* Grilla de estadísticas */
+    .stats-grid {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 40px;
+      text-align: center;
+    }
+
+    /* Número de cada estadística */
+    .stat-numero {
+      font-family: var(--fuente-titulo);
+      font-size: 2.8rem;
+      font-weight: 900;
+      color: var(--color-azul);
+      display: block;
+      text-shadow: var(--sombra-azul);
+    }
+
+    /* Etiqueta de cada estadística */
+    .stat-label {
+      color: var(--color-gris);
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    /* ---- SERVICIOS RÁPIDOS ---- */
+    .servicios-rapidos {
+      padding: 100px 24px;
+    }
+
+    /* Grilla de tarjetas de servicio */
+    .servicios-grid {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    /* Emoji grande en la tarjeta */
+    .card-emoji {
+      font-size: 2.2rem;
+      margin-bottom: 16px;
+      display: block;
+    }
+
+    /* Título de cada tarjeta */
+    .card h3 {
+      font-family: var(--fuente-titulo);
+      font-size: 1rem;
+      letter-spacing: 2px;
+      color: var(--color-blanco);
+      margin-bottom: 12px;
+    }
+
+    /* Descripción de cada tarjeta */
+    .card p {
+      color: var(--color-gris);
+      font-size: 0.92rem;
+      line-height: 1.7;
+      margin-bottom: 20px;
+    }
+
+    /* Enlace de "ver más" en la tarjeta */
+    .card-link {
+      color: var(--color-azul);
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 600;
+      letter-spacing: 1px;
+      transition: var(--transicion);
+    }
+
+    .card-link:hover {
+      color: var(--color-cyan);
+    }
+
+    /* ---- BANNER DE LLAMADA A LA ACCIÓN ---- */
+    .cta-banner {
+      margin: 0 24px 80px;
+      max-width: 1200px;
+      margin-left: auto;
+      margin-right: auto;
+      background: linear-gradient(135deg, rgba(0,170,255,0.15), rgba(0,229,255,0.08));
+      border: 1px solid rgba(0, 170, 255, 0.4);
+      border-radius: 20px;
+      padding: 60px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+      animation: pulseGlow 3s infinite;
+    }
+
+    .cta-banner h2 {
+      font-family: var(--fuente-titulo);
+      font-size: 2rem;
+      letter-spacing: 3px;
+      margin-bottom: 16px;
+    }
+
+    .cta-banner p {
+      color: var(--color-gris);
+      margin-bottom: 32px;
+      font-size: 1rem;
+    }
+
+    /* ---- VIDEO SECTION ---- */
+    .video-section {
+      padding: 80px 24px;
+      border-top: 1px solid var(--color-borde);
+    }
+    .video-frame {
+      max-width: 1000px;
+      width: 100%;
+      aspect-ratio: 16 / 9; /* Proporción panorámica estilo YouTube */
+      margin: 0 auto;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid var(--color-borde);
+      background: #000;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5); /* Sombra para darle profundidad */
+    }
+    .video-frame video {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: contain; /* Muestra todo el video sin recortar, agregando bandas negras si es necesario */
+    }
+
+
+    /* Responsive para móviles */
+    @media (max-width: 768px) {
+      .stats-grid { grid-template-columns: repeat(2, 1fr); }
+      .servicios-grid { grid-template-columns: 1fr; }
+      .hero h1 { font-size: 2.5rem; }
+    }
+  
